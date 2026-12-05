@@ -10,3 +10,9 @@ coverage/
 .vercel/
 .DS_Store
 *.log
+
+# GuideSoft Secret Safety
+*.pem
+*.key
+!.env.example
+!.env.production.example
